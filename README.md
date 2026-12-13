@@ -1,6 +1,6 @@
 # Familien-Daten
 
-Lokale WPF-App (.NET 11) zum Verwalten von Zugangsdaten für Alexander, Tatjana, Maximilian und Emilia.
+Lokale WPF-App (.NET 11) zum Verwalten von Zugangsdaten.
 Keine Cloud, kein Netzwerk, keine Telemetrie.
 
 ## Bedienung
