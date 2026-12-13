@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FamilienDaten.App/FamilienDaten.App.csproj" />
+    <Project Path="src/FamilienDaten.Core/FamilienDaten.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FamilienDaten.Tests/FamilienDaten.Tests.csproj" />
+  </Folder>
+</Solution>

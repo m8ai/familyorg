@@ -1,0 +1,15 @@
+# Build-Ausgaben
+bin/
+obj/
+publish/
+TestResults/
+
+# Persönliche Daten der App (nie ins Repo)
+daten.json
+daten.json.bak
+daten.json.tmp
+avatare/
+
+# Editor
+.vs/
+*.user
