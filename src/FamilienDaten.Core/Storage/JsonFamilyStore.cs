@@ -4,6 +4,13 @@ using FamilienDaten.Core.Models;
 
 namespace FamilienDaten.Core.Storage;
 
+/// <summary>Ver- und Entschlüsselt Passwörter für die Ablage in der Datei.</summary>
+public interface ISecretProtector
+{
+    string Protect(string plainText);
+    string Unprotect(string protectedText);
+}
+
 /// <summary>Liest und schreibt die Daten als JSON-Datei. Passwörter werden verschlüsselt abgelegt.</summary>
 public sealed class JsonFamilyStore(string dataDirectory, ISecretProtector protector)
 {
